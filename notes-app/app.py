@@ -47,8 +47,7 @@ def create_app():
         version = os.environ.get("APP_VERSION", "dev")
         return (
             "<!doctype html><title>Notes app</title>"
-
- main
+            "<h1>Workora notes app — Shared Workspace</h1>"
             f"<p>Version {version}. Try <a href='/api/notes'>/api/notes</a>, "
             "<a href='/health'>/health</a> and <a href='/visits'>/visits</a>.</p>"
         )
