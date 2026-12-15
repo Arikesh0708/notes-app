@@ -52,6 +52,14 @@ def create_app():
             "<a href='/health'>/health</a> and <a href='/visits'>/visits</a>.</p>"
         )
 
+    @app.get("/about")
+    def about():
+        return (
+            "<!doctype html><title>About</title>"
+            "<h1>About this app</h1>"
+            "<p>A practice app for the Workora DevOps tasks.</p>"
+        )
+
     @app.get("/health")
     def health():
         state = "not configured"
